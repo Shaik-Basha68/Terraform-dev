@@ -1,0 +1,15 @@
+ami_id      = "ami-07a00cf47dbbc844c"
+dev_instance_type = "t2.micro"  
+prod_instance_type = "t3.micro"
+instance_name = ["Frontend", "Backend", "Database"]
+web_sg_name  = "sg" 
+egress_from_port = 0
+egress_to_port = 0
+egress_protocol = "-1"
+egress_cidr_blocks = ["0.0.0.0/0"]
+ingress_from_port = 0
+ingress_to_port = 0
+ingress_protocol = "-1"
+ingress_cidr_blocks = ["0.0.0.0/0"]   
+project_name = "Sales-Project"
+//environment = local.environment
