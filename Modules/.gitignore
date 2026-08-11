@@ -1,0 +1,28 @@
+# Local directory for tf state and plugins
+VPC/.terraform/
+
+# Do not commit your infrastructure state files
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Crash logs if a command fails
+crash.log
+crash.*.log
+
+# Ignore variable files which often contain sensitive credentials/secrets
+*.tfvars
+*.tfvars.json
+
+# Ignore override files used for local modifications
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore generated execution plans
+*.tfplan
